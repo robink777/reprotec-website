@@ -61,7 +61,8 @@ a[href^="tel:"]{white-space:nowrap}
 .dreher::before{content:"";width:11px;height:11px;border:solid #fff;border-width:2px 2px 0 0;rotate:45deg;filter:drop-shadow(0 0 2px rgba(11,21,64,.75))}.dreher[data-richtung="-1"]::before{rotate:-135deg}
 .tafel{position:absolute;left:var(--pad);right:var(--pad);bottom:28px;display:grid;align-items:end;pointer-events:none}
 .tafel article{grid-area:1/1;pointer-events:auto;width:min(430px,100%);padding:24px 26px 26px;background:var(--glas);-webkit-backdrop-filter:blur(22px) saturate(1.8);backdrop-filter:blur(22px) saturate(1.8);border-radius:28px;box-shadow:var(--glasrand),0 22px 60px -16px rgba(11,21,64,.5)}
-.js3d .tafel article:not(.an){visibility:hidden}.js3d .tafel article.an:not(.auftakt){animation:karte .55s var(--weich)}
+.js3d .tafel article:not(.an){visibility:hidden}
+html:not(.js3d):not(.no3d) .tafel article:not(.auftakt){visibility:hidden}.js3d .tafel article.an:not(.auftakt){animation:karte .55s var(--weich)}
 @keyframes karte{from{opacity:0;transform:translateY(22px) scale(.97)}}
 .tafel h2{font-size:clamp(28px,2.5vw,38px)}.tafel h2:focus,.tafel h1:focus{outline:none}.tafel p{margin-top:8px;font-size:18px;line-height:1.4}.tafel img{display:none}
 .tafel .row{margin-top:18px}
